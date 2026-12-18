@@ -10,7 +10,7 @@ using its services.
 - **Source:** Kaggle
 - **Target Variable:** Churn
 
-[Dataset Link](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+
 
 ## 3. Input Features
 
